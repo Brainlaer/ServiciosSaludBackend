@@ -4,6 +4,9 @@
 
 <img width="1513" height="770" alt="image" src="https://github.com/user-attachments/assets/778163a6-eb35-4c74-9c50-f4ffbc9a0452" />
 
+<img width="1920" height="947" alt="image" src="https://github.com/user-attachments/assets/9c58e6e8-daf4-4930-b042-2b6ea8f70a1c" />
+
+
 Proyecto académico para la gestión de servicios de una IPS.
 
 ## Tecnologías
