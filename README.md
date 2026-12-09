@@ -1,5 +1,9 @@
 # Sistema de Gestión de Servicios de Salud - IPS
 
+<img width="1513" height="770" alt="image" src="https://github.com/user-attachments/assets/1b4202be-e068-42a7-840c-e62493023c12" />
+
+<img width="1513" height="770" alt="image" src="https://github.com/user-attachments/assets/778163a6-eb35-4c74-9c50-f4ffbc9a0452" />
+
 Proyecto académico para la gestión de servicios de una IPS.
 
 ## Tecnologías
